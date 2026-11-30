@@ -4,7 +4,7 @@
 
 ## Scope
 
-Long-form articles, essays, X Articles and other substantial editorial pieces. Do not apply this structure to a one-line caption or turn an article into a video-production pipeline.
+Substantive long-form work: essays, X Articles, explainers, investigations, case studies, personal essays, tutorials and other substantial editorial pieces. Do not apply this structure to a one-line caption or turn an article into a video-production pipeline.
 
 ## Canonical route and specialist modules
 
@@ -16,7 +16,7 @@ assurance and delivery. It is a method route inside the existing SMS
 
 | Canonical ID | Reference | Responsibility | Trigger |
 |---|---|---|---|
-| `LF-ATLAS` | `long-form-craft-atlas.md` | Genre, narrative, explanation, reader-state, pacing and cognitive-load diagnostics | The reader job/material makes one of these craft decisions consequential |
+| `LF-ATLAS` | `long-form-craft-atlas.md` | Diagnostic map for genre, narrative, explanation, reader-state, pacing and cognitive-load decisions; not deep argument or sentence-craft execution | These genre/reader decisions materially affect the article |
 | `LF-ARG` | `long-form-argument-engineering.md` (A01) | Claim types, grounds/warrants, causal reasoning, alternatives, counterexamples and scope | The article's value depends on an arguable or consequential inference |
 | `LF-MICRO` | `long-form-microcraft-playbook.md` (M01; legacy F13) | Opening, sentence, paragraph, transition, detail, rhetoric, voice, rhythm and ending craft | A material micro-level uncertainty is already known during planning/writing or appears in the draft |
 | `LF-READER` | `long-form-reader-validation.md` (R01; legacy F14) | Independent comprehension, task usability, audience fit and material variant testing | An independent reader outcome is consequential and a suitable test is available |
