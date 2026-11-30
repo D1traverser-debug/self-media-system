@@ -6,9 +6,29 @@
 
 Long-form articles, essays, X Articles and other substantial editorial pieces. Do not apply this structure to a one-line caption or turn an article into a video-production pipeline.
 
-## Craft atlas and genre-specific methods
+## Canonical route and specialist modules
 
-Use `long-form-craft-atlas.md` as the domain-independent craft map when the task requires deeper narrative, argument, explanation, character/case, emotion, dialogue, prose, pacing or reader-cognition decisions. First route the actual reader job and genre; select only the dimensions that matter and mark others N/A. Its 16 dimensions are diagnostic lenses, not 16 mandatory stages. Novel-derived mechanisms are adapted learning evidence, not permission to invent scenes, quotations or interior thoughts in nonfiction. Financial-specific company/market rules remain in their source domain. The atlas is a candidate until real cross-genre article trials and independent outcome evidence support promotion. When the article's central value depends on an arguable thesis, causal explanation, interpretation, comparison, forecast or recommendation, selectively consult `long-form-argument-engineering.md` for claim/grounds/warrant, alternatives, causal scope and counterargument. Do not impose it on descriptive reference or procedural content. When a material sentence-, paragraph-, transition-, detail-, metaphor-, rhetorical-, quote-, rhythm- or ending-level uncertainty is already apparent during planning or writing, or the actual draft shows such an issue, selectively consult `long-form-microcraft-playbook.md`. Do not retrieve it merely because an article is long; do not run all modules as a checklist. When independent reader comprehension, practical usability, audience fit or a material variant decision needs testing, selectively consult `long-form-reader-validation.md`. Choose silent cold read, think-aloud or task-based testing according to the question; do not treat a small qualitative sample as a population estimate.
+`LF-CORE` is the single core route for substantive long-form work (legacy
+taxonomy ID `F12`). It owns the complete editorial task: reader value,
+research, claims or explanation, article architecture, drafting, editing,
+assurance and delivery. It is a method route inside the existing SMS
+`long_form_editorial` capability, not a new controller or scheduler.
+
+| Canonical ID | Reference | Responsibility | Trigger |
+|---|---|---|---|
+| `LF-ATLAS` | `long-form-craft-atlas.md` | Genre, narrative, explanation, reader-state, pacing and cognitive-load diagnostics | The reader job/material makes one of these craft decisions consequential |
+| `LF-ARG` | `long-form-argument-engineering.md` (A01) | Claim types, grounds/warrants, causal reasoning, alternatives, counterexamples and scope | The article's value depends on an arguable or consequential inference |
+| `LF-MICRO` | `long-form-microcraft-playbook.md` (M01; legacy F13) | Opening, sentence, paragraph, transition, detail, rhetoric, voice, rhythm and ending craft | A material micro-level uncertainty is already known during planning/writing or appears in the draft |
+| `LF-READER` | `long-form-reader-validation.md` (R01; legacy F14) | Independent comprehension, task usability, audience fit and material variant testing | An independent reader outcome is consequential and a suitable test is available |
+
+These are conditional capabilities, not mandatory sequential stages. The
+Craft Atlas's 16 dimensions are diagnostic lenses, not a checklist. Novel-
+derived methods never authorize invented scenes, quotations or interior
+thoughts in nonfiction. Financial-specific market rules remain in their
+source domain. Do not force a thesis onto neutral reference/procedural work,
+literary devices onto technical instructions, or formal reader testing onto
+low-risk work. Read only the selected method's relevant scope, avoid-when
+condition, counterexample and evidence status.
 
 ## Reader contract before prose
 
@@ -54,6 +74,19 @@ For each major section, identify its reader question, new information, evidence 
 
 When the material supports a causal or emotional progression, test the sequence explicitly: facts and context → reversal or contradiction → mechanism → differentiated consequences → human or practical cost → constructive implication or earned payoff. This is a candidate pattern, not a required structure; do not force it onto unrelated material.
 
+## Dynamic dependencies and root-first re-entry
+
+This is a dependency graph, not a fixed linear pipeline. Reader contract,
+research questions, evidence, claims/interpretation, structure, manuscript,
+review and delivery may be revisited or partially parallelized according to
+the actual task. New evidence may invalidate an upstream thesis or only one
+dependent section; reopen the earliest contradicted dependency and preserve
+unaffected work. A source correction may reopen claims and their dependent
+sections, title, image anchors and teaser, but does not automatically erase
+independent research or unrelated assets. A delivery defect reopens delivery,
+not a sound argument. Do not create a separate file or JSON node for every
+responsibility merely to simulate governance.
+
 ## Drafting
 
 - Begin with a concrete fact, scene, case, conflict, observation or contradiction when supported.
@@ -85,6 +118,17 @@ Review the full manuscript independently when available, without exposing the au
 
 **Learning closure.** Record scoped failures, the smallest counterexample, actual before/after changes, what worked, what did not, owner corrections and burden/cost as project-local evidence when authorized. Retain domain claims as dated semantic knowledge; retain candidate procedures separately with triggers, inputs, operation, output, falsifier, limits, fallback and replay record. The existing self-learning protocol owns promotion and retirement. A synthetic regression checks mechanical behavior only; two distinct real replays, independent review, counterexample, transfer and rollback evidence are still required. No private author records belong in a public repository.
 
+
+## Assurance state boundaries
+
+Keep source verification, internal review, independent reader/expert review,
+owner acceptance, publication and platform performance separate. A source
+being present does not prove entailment; a correct argument does not prove
+reader comprehension; reader preference does not prove factual truth; owner
+acceptance does not prove publication or performance. A second LLM is not
+automatically independent. Mark missing evidence `UNKNOWN` or
+`NOT_TESTED`; never infer a higher state from CI, self-review or a polished
+preview.
 
 ## Knowledge-to-work feedback (conditional trial, not a gate)
 
