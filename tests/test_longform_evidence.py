@@ -289,7 +289,7 @@ def test_longform_core_routes_canonical_specialists_and_optional_trace():
         assert canonical in editorial
         assert canonical in skill
     assert "not a fixed linear pipeline" in editorial
-    assert "not mandatory stages" in editorial
+    assert "not mandatory sequential stages" in editorial
     assert "editorial_trace" in editorial
     assert "semantic or independent quality proof" in entry
     expected = {
