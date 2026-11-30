@@ -199,31 +199,31 @@
       "id": "long-form-editorial",
       "ref": "skills/social-media-studio/references/long-form-editorial.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Long-form articles, essays and X Articles. Reader contract, argument/story architecture, information progression and payoff. Does not impose finance-specific evidence rules or short-form/video stages."
+      "scope": "LF-CORE (legacy F12): the single core route for substantive long-form articles, essays and X Articles. Owns reader value, research, argument/explanation, structure, drafting, editing, assurance and delivery. Dynamic dependencies; no fixed template or short-form/video stages."
     },
     {
       "id": "long-form-craft-atlas",
       "ref": "skills/social-media-studio/references/long-form-craft-atlas.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Domain-independent craft atlas adapted from Novel Writing Agent and Financial Writing Agent; genre routing and 16 diagnostic dimensions for narrative, argument, explanation, prose and reader cognition. Select applicable methods only; fiction devices do not authorize nonfiction invention; not a universal template or validated writing-quality claim."
+      "scope": "LF-ATLAS: domain-independent genre/craft diagnostic atlas; 16 selectable lenses for narrative, argument, explanation, prose and reader cognition. Use only applicable methods; fiction devices do not authorize nonfiction invention. Candidate, not a universal template."
     },
     {
       "id": "long-form-argument-engineering",
       "ref": "skills/social-media-studio/references/long-form-argument-engineering.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Optional reasoning module for thesis-driven, interpretive, explanatory, causal, comparative, predictive, normative and prescriptive long-form claims. Uses claim/grounds/warrant, argument graph, causal alternatives, counterarguments and qualifiers. Do not impose on neutral reference pieces, procedural tutorials or short copy without a real argument problem."
+      "scope": "LF-ARG / A01: optional reasoning module for thesis-driven, interpretive, explanatory, causal, comparative, predictive, normative and prescriptive claims. Uses claim/grounds/warrant, argument graph, causal alternatives, counterarguments and qualifiers. Do not impose on neutral reference or procedural tutorials."
     },
     {
       "id": "long-form-reader-validation",
       "ref": "skills/social-media-studio/references/long-form-reader-validation.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Optional independent reader evaluation for consequential or uncertain long-form comprehension, argument understanding, explanation transfer, procedural task success, narrative coherence, reader value, trust and variant decisions. Keep these outcomes separate; do not infer truth, population prevalence or distribution performance from small qualitative sessions."
+      "scope": "LF-READER / R01 (legacy F14): optional independent reader evaluation for comprehension, argument understanding, explanation transfer, task success, narrative coherence, reader value, trust and variant decisions. Separate comprehension, preference, factual assurance and distribution."
     },
     {
       "id": "long-form-microcraft-playbook",
       "ref": "skills/social-media-studio/references/long-form-microcraft-playbook.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Deep sentence, paragraph, transition, detail, metaphor, rhetoric, emotion, quotation, explanation and ending craft. Select only for material micro-level writing problems; no fixed prose formula, no AI-humanizer, and no claim of independent quality validation."
+      "scope": "LF-MICRO / M01 (legacy F13): deep sentence, paragraph, transition, detail, metaphor, rhetoric, emotion, quotation, explanation and ending craft. Select only for material micro-level uncertainty/defect; no fixed prose formula or AI-humanizer."
     },
     {
       "id": "platform-packaging",
