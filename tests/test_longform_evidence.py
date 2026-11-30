@@ -292,6 +292,8 @@ def test_longform_core_routes_canonical_specialists_and_optional_trace():
     assert "not mandatory sequential stages" in editorial
     assert "editorial_trace" in editorial
     assert "semantic or independent quality proof" in entry
+    assert "LONG_FORM_ARCHITECTURE.md" in entry
+    assert "LONG_FORM_EDITORIAL_METHOD.md" in entry
     expected = {
         "long-form-editorial": "LF-CORE",
         "long-form-craft-atlas": "LF-ATLAS",
@@ -303,3 +305,10 @@ def test_longform_core_routes_canonical_specialists_and_optional_trace():
         item = next(x for x in catalog["entries"] if x["id"] == item_id)
         assert canonical in item["scope"]
         assert item["status"] == "CANDIDATE_REQUIRES_REVALIDATION"
+    core = next(x for x in catalog["entries"] if x["id"] == "long-form-editorial")
+    atlas = next(x for x in catalog["entries"] if x["id"] == "long-form-craft-atlas")
+    micro = next(x for x in catalog["entries"] if x["id"] == "long-form-microcraft-playbook")
+    assert "tutorials" in core["scope"]
+    assert "diagnostic map" in atlas["scope"]
+    assert "deep argument engineering" in atlas["scope"]
+    assert "planning/writing" in micro["scope"]
