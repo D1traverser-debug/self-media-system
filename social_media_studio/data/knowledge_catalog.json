@@ -199,13 +199,13 @@
       "id": "long-form-editorial",
       "ref": "skills/social-media-studio/references/long-form-editorial.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "LF-CORE (legacy F12): the single core route for substantive long-form articles, essays and X Articles. Owns reader value, research, argument/explanation, structure, drafting, editing, assurance and delivery. Dynamic dependencies; no fixed template or short-form/video stages."
+      "scope": "LF-CORE (legacy F12): the single core route for substantive long-form work across essays, X Articles, explainers, investigations, case studies, personal essays and tutorials. Owns reader value, research, claims/explanation, structure, drafting, editing, assurance and delivery. Dynamic dependencies; no fixed template or short-form/video stages."
     },
     {
       "id": "long-form-craft-atlas",
       "ref": "skills/social-media-studio/references/long-form-craft-atlas.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "LF-ATLAS: domain-independent genre/craft diagnostic atlas; 16 selectable lenses for narrative, argument, explanation, prose and reader cognition. Use only applicable methods; fiction devices do not authorize nonfiction invention. Candidate, not a universal template."
+      "scope": "LF-ATLAS: diagnostic map for genre, reader-state, narrative, explanation and cognitive-load choices. It does not own deep argument engineering or sentence/paragraph repair; those belong to LF-ARG and LF-MICRO. Candidate, not a universal template."
     },
     {
       "id": "long-form-argument-engineering",
@@ -223,7 +223,7 @@
       "id": "long-form-microcraft-playbook",
       "ref": "skills/social-media-studio/references/long-form-microcraft-playbook.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "LF-MICRO / M01 (legacy F13): deep sentence, paragraph, transition, detail, metaphor, rhetoric, emotion, quotation, explanation and ending craft. Select only for material micro-level uncertainty/defect; no fixed prose formula or AI-humanizer."
+      "scope": "LF-MICRO / M01 (legacy F13): deep sentence, paragraph, transition, detail, metaphor, rhetoric, emotion, quotation, explanation and ending craft. Select when a material micro-level uncertainty is already known during planning/writing or a defect appears in the draft; not a fixed prose formula or AI-humanizer."
     },
     {
       "id": "platform-packaging",
