@@ -275,3 +275,31 @@ def test_revision_and_duplicates_invalidate_or_reject_method_observations():
     a["editorial_trace"]["method_observations"] = [row]
     a["title"] = "Different manuscript"
     assert inspect(a)["status"] == "STALE_ARTICLE_TRACE"
+
+
+
+def test_longform_core_routes_canonical_specialists_and_optional_trace():
+    root = Path(__file__).resolve().parents[1]
+    editorial = (root / "skills/social-media-studio/references/long-form-editorial.md").read_text(encoding="utf-8")
+    skill = (root / "skills/social-media-studio/SKILL.md").read_text(encoding="utf-8")
+    entry = (root / "STUDIO_ENTRY.md").read_text(encoding="utf-8")
+    catalog = json.loads((root / "social_media_studio/data/knowledge_catalog.json").read_text(encoding="utf-8"))
+    assert "LF-CORE" in editorial and "LF-CORE" in skill and "LF-CORE" in entry
+    for canonical in ("LF-ATLAS", "LF-ARG", "LF-MICRO", "LF-READER"):
+        assert canonical in editorial
+        assert canonical in skill
+    assert "not a fixed linear pipeline" in editorial
+    assert "not mandatory stages" in editorial
+    assert "editorial_trace" in editorial
+    assert "semantic or independent quality proof" in entry
+    expected = {
+        "long-form-editorial": "LF-CORE",
+        "long-form-craft-atlas": "LF-ATLAS",
+        "long-form-argument-engineering": "LF-ARG",
+        "long-form-microcraft-playbook": "LF-MICRO",
+        "long-form-reader-validation": "LF-READER",
+    }
+    for item_id, canonical in expected.items():
+        item = next(x for x in catalog["entries"] if x["id"] == item_id)
+        assert canonical in item["scope"]
+        assert item["status"] == "CANDIDATE_REQUIRES_REVALIDATION"
