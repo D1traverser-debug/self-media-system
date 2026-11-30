@@ -285,6 +285,8 @@ def test_longform_core_routes_canonical_specialists_and_optional_trace():
     entry = (root / "STUDIO_ENTRY.md").read_text(encoding="utf-8")
     catalog = json.loads((root / "social_media_studio/data/knowledge_catalog.json").read_text(encoding="utf-8"))
     assert "LF-CORE" in editorial and "LF-CORE" in skill and "LF-CORE" in entry
+    assert "diagnostic map" in editorial
+    assert "does not replace the deep specialist methods" in skill
     for canonical in ("LF-ATLAS", "LF-ARG", "LF-MICRO", "LF-READER"):
         assert canonical in editorial
         assert canonical in skill
