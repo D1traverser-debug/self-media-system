@@ -213,3 +213,18 @@ def test_timed_text_and_revision_references_are_reachable_without_topic_speciali
     assert "generation-governance" in refs("visual_design", "cover_design")
     assert "generation-governance" in refs("visual_design", "image_aspect_adaptation")
     assert "short-form-social-copy" in refs("platform_packaging", "cover_copy")
+
+
+def test_rsi_reference_and_archive_first_guard_are_registered():
+    import json
+    catalog = json.loads((ROOT / "social_media_studio/data/knowledge_catalog.json").read_text(encoding="utf-8"))
+    entries = {e["id"]: e for e in catalog["entries"]}
+    entry = entries["recursive-self-improvement"]
+    assert entry["status"] == "ACTIVE_REFERENCE"
+    assert (ROOT / entry["ref"]).is_file()
+    protocol = (ROOT / "skills/social-media-studio/references/self-learning.md").read_text(encoding="utf-8")
+    assert "Archive-first retrieval and no redundant rework" in protocol
+    assert "improvement mechanism" in protocol
+    assert "matched model/tool/evaluator" in protocol
+    assert "held-out tasks" in protocol
+    assert "not, by itself, RSI" in protocol

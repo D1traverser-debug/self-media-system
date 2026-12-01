@@ -108,3 +108,27 @@ When scouting is relevant, compare at least two plausible approaches using prima
 Learning is a continuous responsibility, not a mandatory LEARN stage or fixed role pipeline. Roles such as method author, reviewer and owner are temporary responsibilities assigned only when the demand requires them; they are not permanent workers. The task graph is derived from the current goal, and only declared dependencies block parallel work.
 
 A local correction stays local unless evidence proves a systemic defect. Shared rules change only through the versioned knowledge path above. Rejected approaches remain recorded with why they failed so the system does not rediscover them as if new. Revalidate volatile provider facts before reuse, and never let a learned preference override a new owner instruction.
+
+
+## 10. Archive-first retrieval and no redundant rework
+
+Before reconstructing a previously completed owner task, retrieve the exact existing Session Case, relevant project record, historical audit and cross-project synthesis. Build a compact evidence-gap map: `PRESENT`, `ABSENT`, `CONTRADICTORY`, `STALE` or `UNAVAILABLE`. Reuse verified source facts, decisions, owner corrections, rejected methods, deliverables and QA. Re-open raw source material only when a specific missing/contradictory fact, changed requirement, new falsifier or actual output verification requires it. A derived project card does not replace its source Session Case; repeated inspection is not a new independent replay. Do not redo a task merely to demonstrate research.
+
+Session archives preserve observable, decision-relevant evidence, not hidden chain-of-thought or necessarily a verbatim transcript. Keep this completeness boundary explicit; never invent missing evidence.
+
+## 11. Recursive self-improvement: improve the improver, not only the task artifact
+
+For system-evolution work, load `recursive-self-improvement.md`. Distinguish task-answer refinement, persistent experience, system/harness improvement and strict RSI. A task Skill rewrite under an unchanged Skill optimizer is not, by itself, RSI.
+
+A strict RSI claim requires:
+1. identify the exact improvement mechanism (retrieval, diagnosis, abstraction, proposal/search, review, selection, verification or consolidation);
+2. modify that mechanism as a versioned candidate;
+3. show the modified mechanism is actually invoked in subsequent improvement cycles;
+4. compare old and new improvers from the same starting state, with matched model/tool/evaluator and candidate/compute budgets;
+5. use independent held-out tasks not used to design/select the change, include counterexamples and report task utility, improvement productivity, transfer, regressions and cost separately;
+6. preserve an evaluator, owner goal, permissions and rollback outside the improver's write scope;
+7. obtain independent readback and CAOS acceptance before promotion.
+
+Use the five-level rubric in the reference (L1 manual, L2 assisted, L3 fixed-procedure programmatic improvement, L4 bounded RSI, L5 general RSI) as a classification aid, not a certification by name. The seven functions Collect/Evaluate/Diagnose/Abstract/Update/Verify/Consolidate are revisitable analytical responsibilities, not a mandatory linear pipeline. Keep task-skill improvement and meta-procedure improvement as separate loops; a change to the former does not prove improvement to the latter.
+
+Do not add a new controller, agent team, database or scheduler merely to represent these functions. Improve the smallest existing mechanism implicated by evidence. CI and model self-rating do not establish real owner-outcome improvement or RSI.
