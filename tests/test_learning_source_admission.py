@@ -163,3 +163,18 @@ def test_self_learning_protocol_has_unique_ordered_sections():
     text = POLICY.read_text(encoding="utf-8")
     numbers = [int(x) for x in re.findall(r"^## (\d+)\.", text, flags=re.MULTILINE)]
     assert numbers == list(range(1, len(numbers) + 1))
+
+
+def test_full_caos_execution_contract_is_not_optional_on_direct_tasks():
+    # Structural source regression only; not a native cognition or quality test.
+    for path in ("STUDIO_ENTRY.md", "skills/social-media-studio/SKILL.md"):
+        source = (ROOT / path).read_text(encoding="utf-8")
+        start = source.index("**Full CAOS execution — mandatory, not an optional depth setting.**")
+        contract = source[start:source.index("\n\n", start)]
+        for token in ("every in-scope decision and execution step", "both Direct Session and durable work",
+                      "recursive questioning", "competing causes", "rechallenge", "before action",
+                      "read back the actual result", "independently verify", "earliest contradicted decision",
+                      "not workflow obligations", "not a fixed professional pipeline", "do not prove native selection"):
+            assert token in contract
+        assert "not the complete parent intake" in source
+        assert "semantic-review file alone" in source
