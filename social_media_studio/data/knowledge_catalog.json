@@ -206,6 +206,18 @@
       "ref": "skills/social-media-studio/references/platform-packaging.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
       "scope": "Platform-native field roles, localization, cover-copy separation and current-spec research. A packaging method, not an algorithm predictor or automatic copy generator."
+    },
+    {
+      "id": "audiovisual-source-understanding",
+      "ref": "skills/social-media-studio/references/audiovisual-source-understanding.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "Temporal audiovisual evidence, event state and causal interpretation, sound origin/function and editorial handoff; conditional, not a native perception executor."
+    },
+    {
+      "id": "audio-source-integrity",
+      "ref": "skills/social-media-studio/references/audio-source-integrity.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "Source-bound audio retention, selective component treatment, reconstruction and claim-specific evidence; candidate, not a new executor or identity guarantee."
     }
   ]
 }

@@ -30,6 +30,10 @@ Do not force a fixed emotional category. If the strongest reason to care is simp
 
 Compare materially different angles when the creative direction is uncertain. Reject generic plot recap, empty hype, invented emotional premise or distant narrator voice. If the core angle is weak, reopen angle selection; do not decorate a rejected concept with better adjectives.
 
+#### Conditional mechanism: compress the narrative without explaining the device
+
+When a source contains a distinctive turn, distinguish event structure, intended audience affect and expressive technique. Retrieve the source-media understanding method if the turn is uncertain. Compare at least the literal recap, a truthful interpretive angle, and an appropriate formal/rhetorical reframing where alternatives matter. The frame may borrow a genre, register, point of view, scale contrast or recognizable cultural convention, but cannot invent a source event, motive or quote. Sound, editing and effects are evidence of expression, not automatically the subject of the caption. They can be the subject if the user is demonstrating craft. Test whether a candidate still works unchanged on an unrelated source (genericity), whether removing the source-specific anchor destroys its point (specificity), whether it tells away the payoff (spoiler), and whether its tone supports the intended response. Preserve an earned simple direct line when abstraction harms clarity. Do not require every clip to have a plot, joke, twist or dramatic frame. A neutral instruction or factual announcement is a counterexample. If a rejected angle survives in shorter wording, reopen the mechanism rather than shortening again.
+
 ### 5. Give every requested field a distinct job
 
 - **Standalone post/caption:** one clear thought, joke, observation or value.

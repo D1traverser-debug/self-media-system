@@ -750,7 +750,8 @@
       "knowledge_refs": [
         "benchmark-policy",
         "provider-benchmark",
-        "self-learning"
+        "self-learning",
+        "audiovisual-source-understanding"
       ],
       "method_ids": [],
       "role_ids": [
@@ -841,6 +842,7 @@
       "demand_profiles": {
         "source_media_understanding": {
           "knowledge_refs": [
+            "audiovisual-source-understanding",
             "quality-gates",
             "production-intelligence"
           ],
@@ -875,6 +877,7 @@
         },
         "source_audio_transcription": {
           "knowledge_refs": [
+            "audiovisual-source-understanding",
             "quality-gates"
           ],
           "method_ids": [],
@@ -2087,7 +2090,8 @@
         "production-intelligence",
         "quality-gates",
         "reviewer-execution-attestation",
-        "benchmark-policy"
+        "benchmark-policy",
+        "audio-source-integrity"
       ],
       "method_ids": [
         "T-013"
@@ -2196,6 +2200,7 @@
       "demand_profiles": {
         "video_trim": {
           "knowledge_refs": [
+            "audio-source-integrity",
             "quality-gates"
           ],
           "method_ids": [],
@@ -2328,6 +2333,7 @@
         },
         "original_audio_preservation": {
           "knowledge_refs": [
+            "audio-source-integrity",
             "quality-gates"
           ],
           "method_ids": [],
@@ -2354,6 +2360,7 @@
         },
         "audio_enhancement": {
           "knowledge_refs": [
+            "audio-source-integrity",
             "quality-gates",
             "provider-benchmark"
           ],
@@ -2380,6 +2387,7 @@
         },
         "audio_restoration": {
           "knowledge_refs": [
+            "audio-source-integrity",
             "quality-gates",
             "provider-benchmark"
           ],

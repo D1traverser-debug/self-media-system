@@ -48,6 +48,10 @@ Direct-session work may not have a Studio project. For a material direct-session
 
 An explicit owner preference is authoritative within its scope and may be applied immediately. It is not an empirical method claim and does not need two replays. A method proposed from observed success/failure remains a candidate until the complete evidence ladder is satisfied. Never promote a one-off selection or a personal taste into a universal craft rule.
 
+### Consolidate by mechanism, not by case
+
+Separate the episode's literal facts, owner preference, selected decision, general explanatory mechanism, executable procedure, observable quality oracle and negative evidence. Start with the existing catalog and exact demand profiles. If a mechanism already has an owner, amend or challenge that source, not a second overlapping skill. Create a new professional reference only for a demonstrated distinct responsibility with no suitable owner; link it to exact demand(s), explicit trigger, non-use condition, evidence level and rollback. Generalize by varying surface topic, medium, audience and conditions; keep invariants and expose counterexamples. Do not generalize a successful phrase, genre, model, parameter, or a single numerical threshold. Use the least complex method sufficient for the uncertainty: explanatory principle for judgment, procedure for repeatable decisions, code for stable deterministic operations. Keep private evidence in existing case records, generic method hypotheses in existing versioned sources, and pending transfer in the existing validation backlog. A scoped candidate may be made retrievable before promotion; mark its status and test it in real work. Reuse existing source authority and capability routes rather than inventing a new method registry, scheduler or mandatory fixed workflow. Record which decision changed, why, actual result and cost where observable; a retrieval or document edit is not evidence of effectiveness.
+
 ## 4. Evidence ladder for shared method promotion
 
 A candidate becomes a shared `VERIFIED_OPERATION` only after the complete evidence chain is accepted:

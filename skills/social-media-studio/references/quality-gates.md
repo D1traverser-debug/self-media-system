@@ -36,6 +36,10 @@
 - For a multi-aspect set, preserve the shared concept but design each aspect ratio independently. Do not merely crop one composition into every ratio unless explicitly requested.
 - Do not add collages, panels, UI, titles, slogans or extra images when prohibited or not requested.
 
+### Source-bound static visuals
+
+When the selected mode is an actual source frame, crop, deterministic composite or edit, bind source digest, exact frame/time, allowed spatial/pixel changes, exact text and required output geometry before selecting the executor. Distinguish ratio-only from exact pixel requirements. Generative recreation is not equivalent to a captured frame; do not substitute it when source fidelity is required. A legitimately authorized original illustration or expressive reinterpretation is a different mode. Read back the actual pixels against the source and planned operation; a legible title and correct ratio cannot compensate for broken lineage, missing required content or an exact-size mismatch.
+
 ## Motion, original video and animation only
 
 Apply the following only when the deliverable actually contains motion:
@@ -53,6 +57,8 @@ Apply the following only when the deliverable actually contains motion:
 - Distinguish bitstream identity, PCM identity and perceptual similarity; never describe re-encoded audio as bit-identical.
 - Compare source and output, inspect the actual affected frames/audio, verify synchronization and report any unavoidable loss or truncation.
 - Do not upscale, crop, sharpen, denoise, recolor or alter unrelated material unless requested or explicitly approved.
+
+For selection, restoration or extension of audio rather than whole-stream preservation, use the exact applicable `audio-source-integrity` candidate reference. Map retained/excluded components and source/output time intervals; separate packet/sample identity, similarity, semantic inclusion/exclusion, source identity and continuity, synchronization and audible quality. Do not infer absence of excluded content from a low correlation or correct duration. Scope all evidence to tested intervals/channels, and report unverified semantic or perceptual obligations separately.
 
 ## Quality scales and independent review
 

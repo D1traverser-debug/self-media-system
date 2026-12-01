@@ -178,3 +178,21 @@ def test_full_caos_execution_contract_is_not_optional_on_direct_tasks():
             assert token in contract
         assert "not the complete parent intake" in source
         assert "semantic-review file alone" in source
+
+
+def test_generic_audiovisual_method_candidates_are_discoverable_by_exact_demand():
+    import json
+    catalog = json.loads((ROOT / "social_media_studio/data/knowledge_catalog.json").read_text(encoding="utf-8"))
+    entries = {e["id"]: e for e in catalog["entries"]}
+    profiles = json.loads((ROOT / "social_media_studio/legacy/data/capabilities.json").read_text(encoding="utf-8"))
+    groups = {g["id"]: g for g in profiles["professional_capability_groups"]}
+    routes = {"audiovisual-source-understanding": ("understanding_research", ["source_media_understanding", "source_audio_transcription"]), "audio-source-integrity": ("media_transform", ["original_audio_preservation", "audio_restoration", "audio_enhancement", "video_trim"])}
+    for method, (group, demands) in routes.items():
+        assert entries[method]["status"] == "CANDIDATE_REQUIRES_REVALIDATION"
+        assert (ROOT / entries[method]["ref"]).is_file()
+        for demand in demands:
+            assert method in groups[group]["demand_profiles"][demand]["knowledge_refs"]
+    assert "audio-source-integrity" not in groups["visual_design"]["demand_profiles"]["cover_design"]["knowledge_refs"]
+    assert "audiovisual-source-understanding" not in groups["editorial_writing"]["demand_profiles"]["long_form_editorial"]["knowledge_refs"]
+    for path in ("STUDIO_ENTRY.md", "skills/social-media-studio/SKILL.md"):
+        assert "Method-first retrieval and consolidation" in (ROOT / path).read_text(encoding="utf-8")

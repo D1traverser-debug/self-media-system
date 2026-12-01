@@ -73,6 +73,10 @@ For modern multimodal generation, a prompt is subordinate to the shot/reference 
 
 Do not encode stable character/product/business truth only inside free-form prompt text.
 
+## Source-bound visual mode preflight
+
+For a static cover or other visual derived from source footage, an authorized source-frame/composite plan must route to actual frame extraction and controlled layout, not silently to generative recreation. A reference image passed to a generator is not a guarantee of pixel preservation. If the required source, framing, typography, pixel dimensions or executor cannot be reconciled, reopen the production-method decision; obtain a changed mode authorization only when it changes the brief. Inspect actual output lineage and visible content rather than trusting a planned frame or generation receipt. This is not a ban on explicitly requested expressive reconstruction or native image generation.
+
 ## Provider evidence semantics
 
 Provider/model capabilities, price, availability, terms and deprecation state are volatile observations. Official documentation can establish current supported controls/limits/terms; it does not establish our production quality score.
