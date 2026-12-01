@@ -292,3 +292,15 @@ def test_inspection_rejects_candidate_changes_between_start_and_end_readback(tmp
     assert result["status"] == "INSPECTION_SNAPSHOT_CHANGED_RETRY"
     assert result["observed_conformance_complete"] is False
     assert result["whole_demand_accepted"] is False
+
+
+def test_near_aspect_ratio_does_not_satisfy_exact_pixel_variant(tmp_path):
+    candidate = tmp_path / "near-landscape.png"
+    Image.new("RGB", (1280, 721)).save(candidate)
+    observation = _probe(candidate, deliverable_type="STATIC_IMAGE", declared_media_type="image/png")
+    result = assess_observation(deliverable_type="STATIC_IMAGE", declared_media_type="image/png",
+                               expected_shape={"width": 1280, "height": 720}, observation=observation)
+    assert result["status"] == "MISMATCH"
+    assert "DECLARED_PIXEL_SHAPE_MISMATCH" in result["failures"]
+    assert result["creative_quality_verified"] is False
+    assert result["owner_outcome_verified"] is False

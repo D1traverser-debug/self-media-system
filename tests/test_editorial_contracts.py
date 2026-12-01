@@ -128,3 +128,14 @@ def test_platform_package_supports_optional_cta_without_collapsing_field_roles()
                 "call_to_action": "A truthful opening hook",
             }],
         })
+
+
+def test_synonymous_public_fields_are_not_certified_by_literal_distinctness():
+    # Negative semantic example: structurally distinct strings can communicate one proposition.
+    report = inspect_platform_package({"schema_version": "1.0", "content_intent": "An unexpectedly late delivery",
+        "variants": [{"variant_id": "a", "platform": "X", "locale": "en-US",
+                      "title": "The delivery arrived late", "description": "The parcel missed its scheduled arrival",
+                      "cover_copy": "Not delivered on time"}]})
+    assert report["structural_status"] == "PASS"
+    assert report["variants"][0]["semantic_distinctness_verified"] is False
+    assert report["creative_quality_verified"] is False

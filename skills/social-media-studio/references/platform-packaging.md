@@ -16,6 +16,12 @@ Use when the owner requests a platform package, platform-native variants, title,
 
 Exact-string duplication can be checked mechanically; semantic duplication requires an editorial read. A structurally valid package is not necessarily compelling.
 
+## Field allocation and removal probe
+
+When several independently discoverable fields are requested, choose the common truthful subject/promise and a reveal boundary first. For each field, identify (a) what a reader can understand from that field alone on its intended surface, (b) its additional informational, affective or pragmatic contribution to the package, and (c) what it must not reveal or imply. A title may provide a participant's stance, a caption an interpretive contrast, and cover text a visual question; these are alternatives, not required assignments. Repeat the minimal subject anchor if needed for independent comprehension. Non-redundancy does not mean every word or concept must be different.
+
+Read each field in isolation (including the image where that is the actual cover surface), then remove one field from the complete package. If the removed field contributes nothing but a synonymous assertion, revisit field allocation; if a standalone field becomes unintelligible without another field, supply the minimum useful context. Compare the induced meaning with the source and reveal boundary, including hashtags, logos, invented overlays and implied provenance. Do not force suspense on a tutorial or withhold necessary facts in a safety or informational task. Follow explicit owner-approved wording even if it does not maximize novelty; keep exact decision atoms separate from reusable methods. Mechanical duplicate detection is a lower-bound check, not a semantic oracle.
+
 ## Platform-native adaptation
 
 Adapt for the actual surface, format and audience. Do not assume one universal copy length, hook syntax, hashtag count or algorithm rule applies everywhere. Research current official platform documentation when a current character limit, aspect ratio, safe area, feature or publishing rule materially affects the output.
