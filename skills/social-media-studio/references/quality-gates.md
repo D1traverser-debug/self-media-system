@@ -60,6 +60,16 @@ Apply the following only when the deliverable actually contains motion:
 
 For selection, restoration or extension of audio rather than whole-stream preservation, use the exact applicable `audio-source-integrity` candidate reference. Map retained/excluded components and source/output time intervals; separate packet/sample identity, similarity, semantic inclusion/exclusion, source identity and continuity, synchronization and audible quality. Do not infer absence of excluded content from a low correlation or correct duration. Scope all evidence to tested intervals/channels, and report unverified semantic or perceptual obligations separately.
 
+### Authorized change localization and active-image geometry
+
+In a packaged video distinguish container dimensions, active content, embedded titles/captions, padding, overlay and temporal boundaries. Determine the intended retained rectangle from multiple relevant frames and source layout; crop detection is a diagnostic, not proof of the semantic active area. If the task is to retain the actual picture, do not substitute blur padding, stretching or a standard aspect ratio merely because it is common. Check source-to-output alignment, actual dimensions, protected content and audio/timing separately. A requested reframe to a different canvas is a valid counterexample.
+
+For a localized edit compare aligned before/after frames in the authorized region and protected complement, including representative pre-edit, in-edit and post-edit times. Mean absolute pixel difference or local correlation can help locate drift, but re-encoding, motion, timing, color conversion and small localized damage confound global scores. Inspect actual differences, do not use a fixed MAE threshold for quality or exact equality. For time trim use retained-range packet evidence when bitstream preservation is requested, not whole-file equality. Use existing `audio-source-integrity` and exact output conformance; no new production executor is implied.
+
+### Timed text
+
+For all-dialogue translation, subtitle replacement or bilingual layout, resolve `timed-text-integrity` by exact demand. Keep independent source coverage, translation/meaning, cue timing, spatial/text readability, rendered delivery and audio integrity as distinct obligations. Equal cue counts or matching sidecars cannot certify source completeness or actual synchronization.
+
 ## Quality scales and independent review
 
 - Use a 1–5 scale only when a numeric rubric or quality-critical review is appropriate. The anchors are: 5 reference-level; 4 publishable and close to reference; 3 competent but below the bar; 2 template/demo quality; 1 broken or placeholder.

@@ -196,3 +196,20 @@ def test_generic_audiovisual_method_candidates_are_discoverable_by_exact_demand(
     assert "audiovisual-source-understanding" not in groups["editorial_writing"]["demand_profiles"]["long_form_editorial"]["knowledge_refs"]
     for path in ("STUDIO_ENTRY.md", "skills/social-media-studio/SKILL.md"):
         assert "Method-first retrieval and consolidation" in (ROOT / path).read_text(encoding="utf-8")
+
+
+def test_timed_text_and_revision_references_are_reachable_without_topic_specialists():
+    import json
+    catalog = json.loads((ROOT / "social_media_studio/data/knowledge_catalog.json").read_text(encoding="utf-8"))
+    entries = {e["id"]: e for e in catalog["entries"]}
+    assert entries["timed-text-integrity"]["status"] == "CANDIDATE_REQUIRES_REVALIDATION"
+    assert (ROOT / entries["timed-text-integrity"]["ref"]).is_file()
+    groups = {g["id"]: g for g in json.loads((ROOT / "social_media_studio/legacy/data/capabilities.json").read_text(encoding="utf-8"))["professional_capability_groups"]}
+    def refs(group, demand):
+        return groups[group]["demand_profiles"][demand]["knowledge_refs"]
+    assert "timed-text-integrity" in refs("media_transform", "subtitles")
+    assert "timed-text-integrity" in refs("understanding_research", "source_audio_transcription")
+    assert "timed-text-integrity" not in refs("editorial_writing", "short_form_copy")
+    assert "generation-governance" in refs("visual_design", "cover_design")
+    assert "generation-governance" in refs("visual_design", "image_aspect_adaptation")
+    assert "short-form-social-copy" in refs("platform_packaging", "cover_copy")

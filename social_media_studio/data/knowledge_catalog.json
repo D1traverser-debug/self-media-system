@@ -218,6 +218,12 @@
       "ref": "skills/social-media-studio/references/audio-source-integrity.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
       "scope": "Source-bound audio retention, selective component treatment, reconstruction and claim-specific evidence; candidate, not a new executor or identity guarantee."
+    },
+    {
+      "id": "timed-text-integrity",
+      "ref": "skills/social-media-studio/references/timed-text-integrity.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "Dialogue translation, timed text and caption coverage, cue/source mapping, bilingual layout and rendered verification; not an ASR executor or completeness certificate."
     }
   ]
 }

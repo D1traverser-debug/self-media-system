@@ -39,6 +39,12 @@ Do not manufacture controversy, rage, shame, false intimacy, a shared life story
 
 The intended value and action are hypotheses. They do not forecast reach, CTR, engagement rate or algorithmic distribution.
 
+## Source carrier, relational meaning and recipient action
+
+For material whose surface subject is a vehicle for a human experience, identify the carrier (what is visible), the relation or conflict that is actually represented, the target experience the audience may recognize, and the context in which the audience would use the expression. Compare literal appreciation, relational recognition, playful participation and abstract interpretation by the current communication objective. Preserve a concrete source anchor so a cold reader can recognize both the subject and the bridge; a broader audience is not necessarily a better audience. Do not presume that all viewers share the experience or turn fiction into a psychological diagnosis.
+
+Distinguish comprehension, recognition, amusement, self-identification, intended sharing and actual behavior. A participatory prompt should give the viewer a specific role, understandable choice and meaningful payoff; if the answer is already supplied, or the content offers no participation value, use a direct expression instead. Consider an implied recipient (a person who could recognize or enjoy the same relationship) only when relevant; avoid coercion, fabricated experience, stereotypes and forced CTAs. Transfer evidence: Rogers et al. (1977), https://pubmed.ncbi.nlm.nih.gov/909043/ (self-referential adjective recall, not social-media engagement); Berger (2025), https://doi.org/10.1146/annurev-psych-013024-031524 (sharing is context-dependent). Reader hypotheses remain provisional until assessed on the actual audience.
+
 ## Voice and audience distance
 
 Choose the speaker-audience relationship deliberately: peer, host, guide, observer, expert, creator-to-community or another role. Sound familiar when appropriate without claiming to know private viewer feelings or inventing shared experience. A viewer should not need to accept an unearned personal narrative to understand the post.
