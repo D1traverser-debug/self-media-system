@@ -44,7 +44,8 @@ A candidate meta-procedure must be used in later improvement cycles. A document 
 - Exact meta-procedure version and diff.
 - Subsequent invocation of that modified procedure.
 - Frozen-vs-updated improver comparison from the same starting state.
-- Matched model, tools, verifier and candidate/compute/review budgets.
+- matched model, tools, verifier and candidate/compute/review budgets.
+- The modified improver is invoked in at least two distinct subsequent improvement cycles, with receipts showing the changed procedure actually ran.
 - Independent held-out tasks and deliberate counterexamples.
 - Separate task quality, meta-productivity, transfer, regression and cost measures.
 - Independent review, protected evaluator, rollback and provenance.

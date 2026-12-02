@@ -1,6 +1,6 @@
 {
   "schema_version": "3.0",
-  "profile_version": 14,
+  "profile_version": 15,
   "execution_readiness_contract": "2.0",
   "owner": "SOCIAL_MEDIA_STUDIO",
   "domain_id": "social_media",
@@ -15,7 +15,7 @@
   "agent_operability_scenarios_ref": "docs/agent_operability_scenarios.md",
   "provider_benchmark_ref": "docs/provider_benchmark_protocol.md",
   "canonical_evolution_entrypoint": "audits/EVOLUTION_INDEX.json",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-02",
   "assurance_taxonomy": [
     "DECLARED_ONLY",
     "HARNESS_WIRED",

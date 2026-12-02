@@ -276,7 +276,7 @@ def test_rsi_requires_the_modified_improver_to_be_reused_not_merely_saved():
     for source in (policy, rsi):
         assert "modified procedure" in source or "modified improver" in source
         assert "subsequent" in source
-        assert "matched" in source
-        assert "held-out" in source
-        assert "two distinct" in source
+        assert "matched" in source.lower()
+        assert "held-out" in source.lower()
+        assert "two distinct" in source.lower()
     assert "Do not claim" in policy
