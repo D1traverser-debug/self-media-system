@@ -228,3 +228,55 @@ def test_rsi_reference_and_archive_first_guard_are_registered():
     assert "matched model/tool/evaluator" in protocol
     assert "held-out tasks" in protocol
     assert "not, by itself, RSI" in protocol
+
+
+def test_case_memory_must_be_bound_to_current_action_and_observable_check():
+    policy = POLICY.read_text(encoding="utf-8")
+    for token in (
+        "Experience-to-action bridge",
+        "source@version",
+        "current decision or action changed/protected",
+        "observable acceptance check",
+        "Reading, citing, remembering or listing a case is never sufficient",
+        "NOT_APPLIED_EXECUTION_LAPSE",
+        "RETRIEVAL_MISS",
+        "Repair the layer that actually failed",
+    ):
+        assert token in policy
+
+
+def test_direct_session_skill_compares_retrieved_methods_with_actual_execution():
+    skill_text = (ROOT / "skills/social-media-studio/SKILL.md").read_text(encoding="utf-8")
+    for token in (
+        "Bind retrieval to current action",
+        "Execute from the map",
+        "Compare after execution",
+        "APPLIED_INEFFECTIVE",
+        "NOT_APPLIED_EXECUTION_LAPSE",
+        "Repair the responsible layer",
+        "Native Skill selection and automatic execution in a fresh ChatGPT chat remain unverified",
+    ):
+        assert token in skill_text
+
+
+def test_meta_improver_is_wired_to_existing_learning_and_evolution_capability():
+    import json
+    policy = json.loads((ROOT / "social_media_studio/legacy/data/capabilities.json").read_text(encoding="utf-8"))
+    capability = next(x for x in policy["capabilities"] if x["capability_id"] == "learning_and_evolution")
+    assert "recursive-self-improvement.md" in capability["executor_ref"]
+    assert "self-learning.md §12" in capability["invocation_path"]
+    assert "self-learning.md §13" in capability["invocation_path"]
+    assert "method-to-current-action mapping" in capability["evidence_contract"]
+    assert capability["safe_degraded_modes"] == ["CHAT_BRIDGED"]
+
+
+def test_rsi_requires_the_modified_improver_to_be_reused_not_merely_saved():
+    policy = POLICY.read_text(encoding="utf-8")
+    rsi = (ROOT / "skills/social-media-studio/references/recursive-self-improvement.md").read_text(encoding="utf-8")
+    for source in (policy, rsi):
+        assert "modified procedure" in source or "modified improver" in source
+        assert "subsequent" in source
+        assert "matched" in source
+        assert "held-out" in source
+        assert "two distinct" in source
+    assert "Do not claim" in policy

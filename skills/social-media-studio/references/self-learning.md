@@ -132,3 +132,81 @@ A strict RSI claim requires:
 Use the five-level rubric in the reference (L1 manual, L2 assisted, L3 fixed-procedure programmatic improvement, L4 bounded RSI, L5 general RSI) as a classification aid, not a certification by name. The seven functions Collect/Evaluate/Diagnose/Abstract/Update/Verify/Consolidate are revisitable analytical responsibilities, not a mandatory linear pipeline. Keep task-skill improvement and meta-procedure improvement as separate loops; a change to the former does not prove improvement to the latter.
 
 Do not add a new controller, agent team, database or scheduler merely to represent these functions. Improve the smallest existing mechanism implicated by evidence. CI and model self-rating do not establish real owner-outcome improvement or RSI.
+
+
+## 12. Experience-to-action bridge: a case must change or protect a real action
+
+Use this contract on every substantive owner-facing task. It applies to direct conversational work and durable Studio work; it does not require a dummy project or a new ledger.
+
+### Before the first consequential decision
+
+1. Resolve the exact current owner demand and professional demand profile.
+2. Retrieve only the applicable canonical method sources, the private routing index, relevant owner preference atoms and relevant Session Case/project-card evidence. Use the archive-first gap map before reopening a previously inspected source.
+3. Distinguish source authority and evidence level: current owner instruction, original owner message, verified file/tool record, derived summary, candidate method or unavailable evidence.
+4. If a relevant source cannot be retrieved, mark the gap explicitly. Never imply that an uninspected archive or a summary-level source was read as an original.
+
+### Convert retrieval into an action map
+
+For each material source, record a compact mapping:
+
+source@version → evidence/mechanism → current decision or action changed/protected → observable acceptance check → applicability boundary
+
+Use one of these dispositions:
+
+- APPLIED: the mechanism actually changes or protects a named current decision/action, with an observable check.
+- CONSULTED_NO_CHANGE: the source was relevant and read, but the current evidence already supports the same decision; explain why no change was needed.
+- NOT_APPLICABLE: the source's trigger or scope does not match this task.
+- REJECTED: the source conflicts with stronger current evidence or its own counterexample/failure condition.
+- UNRESOLVED: source version, applicability or evidence conflict remains material.
+
+Reading, citing, remembering or listing a case is never sufficient to mark it APPLIED. Do not invent a change merely to prove reuse. A previously accepted project decision may be reused as a narrowly scoped decision lock; it is not thereby promoted into a general method.
+
+### During execution
+
+Use the map at the actual decision/effect boundary. Preserve valid prior decisions and completed verification. Reopen only the earliest dependency contradicted by a new owner instruction, changed input, stale source, unresolved evidence or a new falsifier. Do not repeat source analysis, prompt design, tool research or QA already supported by current evidence merely to demonstrate diligence. Keep CAOS challenge, authorization and independent acceptance in force.
+
+### After execution
+
+Compare the planned action map with the actual artifact, operation and outcome. Record one outcome per material mapping:
+
+- APPLIED_EFFECTIVE: the mapped mechanism was used and the relevant acceptance check passed.
+- APPLIED_INEFFECTIVE: the mechanism was used but failed its acceptance check.
+- NOT_APPLIED_EXECUTION_LAPSE: a relevant method was retrieved but not used at the required decision.
+- RETRIEVAL_MISS: relevant existing evidence was not found before the decision.
+- NOT_APPLICABLE: the trigger/scope did not apply.
+- OUTCOME_UNVERIFIED: execution occurred but no adequate independent outcome evidence exists.
+
+Capture preventable owner corrections and avoidable rework separately from legitimate owner scope changes. A successful artifact after repeated owner correction is not evidence that the learning loop worked.
+
+### Repair the layer that actually failed
+
+| Observed result | Correct improvement target |
+|---|---|
+| RETRIEVAL_MISS | Retrieval query, index, source locator, context assembly or freshness/invalidation |
+| NOT_APPLIED_EXECUTION_LAPSE | Skill invocation, decision-to-action binding or execution enforcement |
+| APPLIED_INEFFECTIVE | The professional method, its applicability or its acceptance criterion |
+| Tool/operation failure | The actual executor, adapter or tool contract |
+| Verifier/acceptance gap | The independent evaluation method or evidence contract |
+| Stale/contradictory source | Version resolution and dependent-claim invalidation |
+
+Do not respond to every failure by adding another memory, reminder, role or stage. If the right method was already available but not applied, improve application/retrieval enforcement; do not duplicate the method. If the method was applied and failed, challenge the method itself. Change the smallest responsible mechanism and preserve rollback.
+
+A candidate method may be retrieved and tested within its declared scope before promotion, but must remain visibly a candidate. A real, distinct future task is the replay; rerunning the same fixture or rereading the same archive is not an independent replay.
+
+## 13. Meta-improver operating contract
+
+This is the operational bridge from ordinary experience learning to RSI. Trigger it on an explicit system-evolution request, a repeated material failure after a prior repair, or evidence that the learning procedure itself is causing preventable rework.
+
+1. Freeze the baseline. Record the exact current self-learning, Skill/entry, routing and relevant harness revisions. Identify the actual improver path in use; do not compare against an imagined old process.
+2. Evaluate the old loop. Use task evidence and action-map outcomes to locate the failing function: collection, retrieval, evaluation, diagnosis, abstraction, proposal, selection, application, verification or consolidation.
+3. Challenge competing causes. Distinguish a missing method from a missed retrieval, an available-but-unapplied method, a bad method, a tool limitation, an inadequate verifier and a changed owner goal. Choose the cause using discriminating evidence.
+4. Change the smallest meta-component. Make a versioned candidate change to the procedure that generates/retrieves/diagnoses/selects/applies/verifies future improvements. A task-Skill edit alone is not a meta-improver change.
+5. Preserve an independent oracle. The improver cannot rewrite the owner's goal, permission boundary, verifier, held-out set or acceptance threshold used to judge itself.
+6. Compare fairly. Where feasible, run frozen and updated improvers from the same starting evidence, with matched model/tools, candidate count, time/token/review budget and evaluator. Include a negative or contradictory case and held-out tasks not used to design/select the update.
+7. Reuse the modified improver. Run at least two distinct subsequent improvement cycles with the updated procedure and preserve receipts proving it was invoked. Merely storing the updated document does not satisfy this step.
+8. Measure separately. Report task quality, method-application success, retrieval precision/false positives, preventable owner corrections/rework, meta-productivity per fixed budget, transfer, regressions and cost. Do not trade off owner outcome quality for a higher number of edits or saved rules.
+9. Retain or roll back. Require independent readback and CAOS acceptance. Keep rejected candidates and the prior accepted version. If an independent verifier is unavailable, retain a candidate and state the assurance limit; do not self-certify.
+
+The current ChatGPT Library/Files path is a conversational bridge. The standalone Python runtime's knowledge_lookup reads the packaged repository catalog; it does not fetch private Library casebooks or prove native Skill selection. Do not claim a hard runtime gate or automatic fresh-chat activation from this operating contract. Verify those separately with first-party evidence.
+
+A strict L4 claim remains unavailable until the modified improver is actually reused in later cycles and shows better meta-productivity on matched, held-out tasks. Until then, report ASSISTED_IMPROVEMENT or CANDIDATE_META_IMPROVEMENT.

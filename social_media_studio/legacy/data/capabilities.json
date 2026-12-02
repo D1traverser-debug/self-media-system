@@ -653,9 +653,9 @@
       "capability_id": "learning_and_evolution",
       "scope": "PRODUCTION_GROWTH_IP_COMMERCIAL_OUTCOME_LEARNING",
       "assurance_ceiling": "HARNESS_WIRED",
-      "invocation_path": "StudioEngine record_learning CANDIDATE only -> scoped tests/replay evidence references for independent future validation -> exact local list/retirement, historical preservation; general promotion NOT IMPLEMENTED",
+      "invocation_path": "Direct-session/ChatGPT: current SMS Skill -> self-learning.md §12 experience-to-action bridge -> exact private Library retrieval and method-to-action receipt -> post-task outcome comparison; system evolution additionally invokes recursive-self-improvement.md and self-learning.md §13. Standalone StudioEngine: record_learning creates project-local CANDIDATE only; no private Library bridge or autonomous global promotion.",
       "executor_type": "OWNER_LEARNING_AND_MAINTENANCE_PIPELINE",
-      "executor_ref": "social_media_studio/legacy/business_metrics.py + social_media_studio/legacy/experiments.py + social_media_studio/legacy/data/execution-plan.json + skills/social-media-studio/references/self-learning.md + audits/EVOLUTION_INDEX.json",
+      "executor_ref": "social_media_studio/legacy/business_metrics.py + social_media_studio/legacy/experiments.py + social_media_studio/legacy/data/execution-plan.json + skills/social-media-studio/references/self-learning.md + skills/social-media-studio/references/recursive-self-improvement.md + audits/EVOLUTION_INDEX.json",
       "required_tools": [
         "owner_evidence",
         "research_tools_as_needed",
@@ -668,7 +668,10 @@
         "challenge/rejection evidence",
         "experiment attribution boundary",
         "test/replay result",
-        "promotion or rejection receipt"
+        "promotion or rejection receipt",
+        "method-to-current-action mapping",
+        "observable acceptance check and post-task application outcome",
+        "exact old/new improver version and subsequent invocation receipts for RSI claims"
       ],
       "side_channel_allowed": false,
       "safe_degraded_modes": [
@@ -676,7 +679,7 @@
       ],
       "current_route": {
         "status": "PARTIAL_ENGINE",
-        "description": "StudioEngine record_learning CANDIDATE only -> scoped tests/replay evidence references for independent future validation -> exact local list/retirement, historical preservation; general promotion NOT IMPLEMENTED"
+        "description": "PARTIAL CHAT_BRIDGED + PROJECT_CANDIDATE_LEDGER: conversational Skill/Files action-map procedure; StudioEngine record_learning remains CANDIDATE only. No native Library runtime bridge, autonomous promotion or verified RSI."
       },
       "historical_invocation_path": "typed outcome/production/experiment evidence -> bounded learning candidate -> challenge -> tests/replay -> owner promotion",
       "historical_executor_ref": "social_media_studio/legacy/business_metrics.py + social_media_studio/legacy/experiments.py + social_media_studio/legacy/data/execution-plan.json + skills/social-media-studio/references/self-learning.md + audits/EVOLUTION_INDEX.json"

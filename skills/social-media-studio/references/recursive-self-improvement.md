@@ -65,3 +65,22 @@ Do not treat CI, model self-rating, a larger archive or one successful task as p
 - Skill∞: https://arxiv.org/abs/2610.35434
 
 Several sources are recent preprints. Reported results are bounded experimental evidence, not proof of general RSI.
+
+
+## 13. Operational application inside SMS
+
+The RSI reference is not a decorative research note. Its operating route is:
+
+- Normal owner task: current SMS Skill → self-learning.md §12 experience-to-action bridge → exact demand profile and relevant private Library evidence → method-to-action map → actual execution → outcome comparison.
+- Material correction or repeated failure: the same task loop plus a root-cause decision about whether retrieval, application, method, executor or verifier failed.
+- System/agent evolution request: invoke the existing learning_and_evolution capability, load this RSI reference and self-learning.md §13, freeze the current improver, make a scoped candidate change, and plan the next real improvement cycles.
+- Private evidence remains in the existing Library. Public repository changes may contain generic methods, non-personal rules, source references and validation evidence, never raw private chats or owner-specific profile data.
+
+A case is operationally useful only when its evidence is either reused to change/protect a current decision, or explicitly rejected as not applicable/contradictory. A method is useful only when its mechanism is bound to an action and a falsifiable acceptance check. A meta-improver change is useful only when the changed procedure is used again and improves later changes.
+
+### Current application receipt — 2026-12-02
+
+- Existing source records retrieved before further architecture decisions: CROSS_CHAT_METHOD_SYNTHESIS_2026-11-27.md, CROSS_CHAT_EXPERIENCE_CASEBOOK.md, PROCESS_QUALITY_BASELINE.md, SESSION_CASE_ARCHIVE_PROTOCOL.md, eight recent Session Case records, private cross-project index/taxonomy/backlog, and the current PR/checkpoint/source files.
+- Reused: archive completeness boundary, Case 11's retrieval/application gap, existing RSI-01 phase plan, existing self-learning evidence ladder and current capability route.
+- Protected decision: do not reanalyse archived video projects or create another project/memory database; improve the existing retrieval/application procedure and its meta-improver.
+- Outcome: one assisted architecture-task application. This is not an independent natural media-task replay, not evidence of native fresh-chat Skill activation and not L4 RSI.
