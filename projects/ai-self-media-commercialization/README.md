@@ -14,7 +14,7 @@ This is the default integrated Video-domain business Program for:
 - commercialization, sponsorship, rights and offer architecture;
 - provider-neutral audiovisual production and production-system learning.
 
-It is **not** an isolated future-import package and it is not a child of `pilot-001` or `pilot-002`. Historical Pilot projects remain separately resumable child states and their rejected/process-invalid media never become accepted inputs by proximity.
+It is **not** an isolated future-import package and it is not a child of `pilot-001` or `pilot-002`. Pilot 001/002 work-order artifacts were removed from the repository on 2026-12-02; their IDs remain retired tombstones and are not resumable.
 
 Current product architecture: `../../docs/media_business_os.md`.  
 Current provider benchmark method: `../../docs/provider_benchmark_protocol.md`.  

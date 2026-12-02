@@ -75,7 +75,7 @@ The bridge is not complete merely because files or a PR exist. Required evidence
 
 ## Historical archive
 
-The former 2026-10-15 H1 face-shell/A2 work remains in its original files for provenance and audit only. It is superseded by IPOS R39 and is not the current creative task. Pilot 002 remains a separate historical child project; rejected/process-invalid artifacts are not accepted inputs here.
+The former 2026-10-15 H1 face-shell/A2 work remains historical and is superseded by IPOS R39; its prompts and images are not current authority. Pilot 001/002 work-order artifacts were removed from the repository on 2026-12-02; their IDs remain retired tombstones and cannot be resumed.
 
 ## Parallel production-system candidate — local programmatic graphics
 

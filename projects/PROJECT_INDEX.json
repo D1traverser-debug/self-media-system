@@ -39,11 +39,10 @@
         "旧视频主项目"
       ],
       "legacy_alias_semantics": "video-growth:main is a historical Video-domain compatibility alias only; it is not a CAOS governance task identity.",
-      "state_refs": [
-        "projects/pilot-002/PROGRAM_STATE.json"
-      ],
+      "state_refs": [],
       "automatic_resume": false,
-      "original_status": "HOLD"
+      "original_status": "HOLD",
+      "cleanup_disposition": "TOMBSTONE_ONLY; historical work-order files removed 2026-12-02"
     },
     {
       "project_id": "pilot-001",
@@ -54,20 +53,19 @@
         "pilot-001",
         "Pilot 001"
       ],
-      "state_refs": [
-        "projects/pilot-001/README.md"
-      ],
+      "state_refs": [],
       "automatic_resume": false,
-      "original_status": "HISTORICAL"
+      "original_status": "HISTORICAL",
+      "cleanup_disposition": "TOMBSTONE_ONLY; historical work-order files removed 2026-12-02"
     }
   ],
   "resolution_rules": [
     "No default project or active repository task.",
-    "All listed entries are retired evidence; an explicit request may retrieve evidence, not resume old execution.",
+    "All listed entries are retired identities; any retained project data is evidence-only and no entry may be resumed.",
     "New work derives only from current owner demand and exact approved inputs.",
     "Continuation selects a non-retired exact Studio workspace identity; no alias or search rank can select a task."
   ],
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-02",
   "governance": {
     "system": "CAOS",
     "mode": "CHAT_GOVERNED_EXTERNAL",
