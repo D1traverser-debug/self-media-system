@@ -49,7 +49,9 @@ def test_direct_session_learning_is_read_before_decision_and_write_after_materia
     assert "Direct-session continuity transaction — required for substantive owner-facing work:" in skill_text
     for token in (
         "Read before deciding.",
-        "Write after a material correction, selection, failure or outcome.",
+        "Bind retrieval to current action",
+        "Compare after execution",
+        "Persist material evidence",
         "PROCESS_QUALITY_BASELINE.md",
         "PERSISTED_READBACK_VERIFIED",
         "NOT_PERSISTED",

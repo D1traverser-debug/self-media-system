@@ -653,7 +653,7 @@
       "capability_id": "learning_and_evolution",
       "scope": "PRODUCTION_GROWTH_IP_COMMERCIAL_OUTCOME_LEARNING",
       "assurance_ceiling": "HARNESS_WIRED",
-      "invocation_path": "Direct-session/ChatGPT: current SMS Skill -> self-learning.md §12 experience-to-action bridge -> exact private Library retrieval and method-to-action receipt -> post-task outcome comparison; system evolution additionally invokes recursive-self-improvement.md and self-learning.md §13. Standalone StudioEngine: record_learning creates project-local CANDIDATE only; no private Library bridge or autonomous global promotion.",
+      "invocation_path": "Direct-session/ChatGPT: current SMS Skill -> self-learning.md §12 experience-to-action bridge -> exact private Library retrieval and method-to-action receipt -> post-task outcome comparison; system evolution additionally invokes recursive-self-improvement.md and self-learning.md §13. Standalone StudioEngine: record_learning creates project-local CANDIDATE only; no private Library bridge or autonomous global promotion. Evidence path includes scoped tests/replay results and subsequent-cycle receipts.",
       "executor_type": "OWNER_LEARNING_AND_MAINTENANCE_PIPELINE",
       "executor_ref": "social_media_studio/legacy/business_metrics.py + social_media_studio/legacy/experiments.py + social_media_studio/legacy/data/execution-plan.json + skills/social-media-studio/references/self-learning.md + skills/social-media-studio/references/recursive-self-improvement.md + audits/EVOLUTION_INDEX.json",
       "required_tools": [
