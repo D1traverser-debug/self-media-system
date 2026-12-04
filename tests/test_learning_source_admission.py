@@ -104,6 +104,8 @@ def test_exact_demand_profiles_point_to_the_expected_editorial_and_packaging_sou
     assert "platform-packaging" in groups["platform_packaging"]["demand_profiles"]["cover_copy"]["knowledge_refs"]
     assert "visual-development" in groups["visual_design"]["knowledge_refs"]
     assert "platform-packaging" in groups["visual_design"]["demand_profiles"]["cover_design"]["knowledge_refs"]
+    assert "visual-development" in groups["visual_design"]["demand_profiles"]["cover_design"]["knowledge_refs"]
+    assert "DESIGN_RESEARCH_METHOD_V2" not in groups["visual_design"]["demand_profiles"]["cover_design"]["knowledge_refs"]
     assert "short-form-social-copy" in groups["platform_packaging"]["demand_profiles"]["platform_title"]["knowledge_refs"]
     assert "platform-packaging" in groups["platform_packaging"]["demand_profiles"]["platform_description"]["knowledge_refs"]
     assert {"generation-governance", "quality-gates"} <= set(groups["visual_design"]["demand_profiles"]["image_aspect_adaptation"]["knowledge_refs"])

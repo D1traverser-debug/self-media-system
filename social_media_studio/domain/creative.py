@@ -88,6 +88,8 @@ def inspect_visual_direction(data: Mapping[str, Any], *, source_frame_only: bool
         "candidate_ids": list(candidates),
         "structural_status": "PASS",
         "source_frame_route_check": "DECLARED_ROUTE_COMPATIBLE" if source_frame_only else "NOT_REQUESTED",
+        "checked_operation": operation if source_frame_only else None,
+        "checked_frame_source_ref": source_ref if source_frame_only else None,
         "actual_executor_verified": False,
         "selected_task_graph": None, "generation_authorized": False,
         "generated_pixels_observed": False, "semantic_goal_verified": False,

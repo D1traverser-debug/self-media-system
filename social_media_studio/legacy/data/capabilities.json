@@ -1446,7 +1446,7 @@
             "professional-aesthetics",
             "platform-packaging",
             "audience-response",
-            "DESIGN_RESEARCH_METHOD_V2",
+            "visual-development",
             "generation-governance"
           ],
           "method_ids": [
@@ -1475,7 +1475,7 @@
             "PREPARE_ONLY_GENERATION",
             "MOBILE_ILLEGIBILITY"
           ],
-          "selection_notes": "Define click reason grounded in content, focal subject, hierarchy, contrast, safe area, typography and licensed font; compare at thumbnail scale. Preserve exact ratio and preparation-only boundary."
+          "selection_notes": "Define click reason grounded in content, focal subject, hierarchy, contrast, safe area, typography and licensed font; compare materially different scene/composition candidates at thumbnail scale before production when quality risk warrants. Use only applicable static principles of visual-development; no mandatory motion/shot pipeline. Preserve exact ratio and preparation-only boundary."
         },
         "avatar_design": {
           "knowledge_refs": [

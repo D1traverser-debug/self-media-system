@@ -146,6 +146,10 @@ def inspect_platform_package(data: Mapping[str, Any], *, protected_fields: Mappi
         locale = _locale(v.get("locale"))
         fields = {name: _text(v.get(name), name, optional=True)
                   for name in ("title", "description", "cover_copy", "call_to_action")}
+        # Preserve exact protected text in the returned package as well as in
+        # admission; ordinary unprotected fields retain existing normalization.
+        for name in fields.keys() & locks.get(identifier, {}).keys():
+            fields[name] = v[name]
         if not any(fields.values()):
             raise EditorialContractError("platform variant has no public text or cover copy")
         strings = [(name, _norm(text)) for name, text in fields.items() if text]

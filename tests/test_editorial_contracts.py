@@ -150,6 +150,10 @@ def test_protected_package_fields_are_compared_to_separate_prior_values():
     report = inspect_platform_package(package, protected_fields=protected)
     assert report["protected_field_check"] == "EXACT_VALUES_MATCH"
     assert report["creative_quality_verified"] is False
+    padded = {**package, "variants": [{**package["variants"][0], "description": "  line one\n\nline two  "}]}
+    padded["variants"][0]["description"] = "  line one\n\nline two  "
+    preserved = inspect_platform_package(padded, protected_fields={"v1": {"description": padded["variants"][0]["description"]}})
+    assert preserved["variants"][0]["description"] == padded["variants"][0]["description"]
     for change in ({"description": "line one\nline two"}, {"hashtags": ["#b", "#a"]}, {"variant_id": "replacement"}):
         altered = {**package, "variants": [{**package["variants"][0], **change}]}
         with pytest.raises(EditorialContractError, match="protected"):
