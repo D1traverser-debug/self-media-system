@@ -42,10 +42,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("inspect-visual", help="read-only visual direction, reference-role and prompt-intent contract")
     p.add_argument("source", type=Path)
+    p.add_argument("--source-frame-only", action="store_true", help="check proposed operation against a frozen source-frame-only plan")
 
     p = sub.add_parser("inspect-editorial", help="read-only structural check for a cross-platform package or long article")
     p.add_argument("source", type=Path)
     p.add_argument("--kind", choices=["package", "article", "short-copy"], required=True)
+    p.add_argument("--protected-fields", type=Path, help="package only: exact prior protected field values by variant ID")
 
     p = sub.add_parser("knowledge", help="locate reusable methods without activating task history")
     p.add_argument("--id", help="exact knowledge method ID")
@@ -287,7 +289,7 @@ def main(argv: list[str] | None = None) -> int:
         if command == "inspect-visual":
             from .domain.creative import inspect_visual_direction
             try:
-                result = inspect_visual_direction(_read_json(args.source))
+                result = inspect_visual_direction(_read_json(args.source), source_frame_only=args.source_frame_only)
             except ValueError as exc:
                 raise StudioError(str(exc)) from exc
             _emit(result)
@@ -300,7 +302,10 @@ def main(argv: list[str] | None = None) -> int:
                     "article": inspect_long_article,
                     "short-copy": inspect_short_copy,
                 }
-                result = inspectors[args.kind](_read_json(args.source))
+                if args.protected_fields is not None and args.kind != "package":
+                    raise ValueError("--protected-fields applies only to a platform package")
+                kwargs = {"protected_fields": _read_json(args.protected_fields)} if args.protected_fields is not None else {}
+                result = inspectors[args.kind](_read_json(args.source), **kwargs)
             except ValueError as exc:
                 raise StudioError(str(exc)) from exc
             _emit(result)

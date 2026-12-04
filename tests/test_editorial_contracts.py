@@ -139,3 +139,19 @@ def test_synonymous_public_fields_are_not_certified_by_literal_distinctness():
     assert report["structural_status"] == "PASS"
     assert report["variants"][0]["semantic_distinctness_verified"] is False
     assert report["creative_quality_verified"] is False
+
+def test_protected_package_fields_are_compared_to_separate_prior_values():
+    from social_media_studio.domain.editorial import inspect_platform_package, EditorialContractError
+    package = {"schema_version": "1.0", "content_intent": "quiet visual appreciation",
+               "variants": [{"variant_id": "v1", "platform": "OTHER", "platform_name": "example",
+                             "locale": "zh-CN", "title": "new title", "description": "line one\n\nline two",
+                             "cover_copy": "distinct cover", "hashtags": ["#a", "#b"]}]}
+    protected = {"v1": {"description": "line one\n\nline two", "hashtags": ["#a", "#b"]}}
+    report = inspect_platform_package(package, protected_fields=protected)
+    assert report["protected_field_check"] == "EXACT_VALUES_MATCH"
+    assert report["creative_quality_verified"] is False
+    for change in ({"description": "line one\nline two"}, {"hashtags": ["#b", "#a"]}, {"variant_id": "replacement"}):
+        altered = {**package, "variants": [{**package["variants"][0], **change}]}
+        with pytest.raises(EditorialContractError, match="protected"):
+            inspect_platform_package(altered, protected_fields=protected)
+    assert inspect_platform_package(package)["protected_field_check"] == "NOT_REQUESTED"
