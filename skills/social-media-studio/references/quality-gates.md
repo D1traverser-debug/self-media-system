@@ -33,7 +33,7 @@
 - Preserve reference roles: identify what may influence the result and what must not transfer.
 - Use canonical dimensions as explicit width × height plus orientation. Normalized ratios are always WIDTH:HEIGHT.
 - If the user explicitly supplies HEIGHT:WIDTH, reverse the axes when normalizing. For example, 4:3 HEIGHT:WIDTH becomes 3:4 WIDTH:HEIGHT and is portrait. If the axis order is genuinely ambiguous and changes the output, ask one concise clarification.
-- For a multi-aspect set, preserve the shared concept but design each aspect ratio independently. Do not merely crop one composition into every ratio unless explicitly requested.
+- For a multi-aspect set, preserve the shared concept but design each aspect ratio independently. When same-series continuity is required, compare the actual outputs against the bound baseline for protected style, identity, palette, typography and motifs as applicable; a correct ratio alone cannot pass. Use generation-governance for corrective routing. Do not merely crop one composition into every ratio unless explicitly requested.
 - Do not add collages, panels, UI, titles, slogans or extra images when prohibited or not requested.
 
 ### Source-bound static visuals

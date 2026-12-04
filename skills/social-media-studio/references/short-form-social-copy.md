@@ -16,7 +16,7 @@ Do not invent a creator's motive, a character's inner life, a viewer's personal 
 
 ### 2. Find the content-specific reason to care
 
-Do not stop at what happens in the clip. Identify what makes this particular moment worth attention: an unexpected action, recognizable situation, unusual contrast, payoff, useful insight, expressive detail or another source-grounded feature.
+Identify the source-specific value before selecting a creative mechanism: an unexpected action, recognizable situation, unusual contrast, payoff, useful insight, expressive detail or sensory/formal appeal (e.g. movement, rhythm, composition or material transformation). For an aesthetic work, a concise invitation to experience that appeal can be sufficient; do not manufacture a plot, conflict or deeper thesis. If the work actually has a narrative or instructional purpose, preserve it instead.
 
 Do not turn a game, pet or entertainment clip into a news report or generic philosophical monologue unless that is explicitly the requested editorial form.
 
