@@ -55,3 +55,20 @@ def test_editing_needs_a_reference_and_prompt_not_mandatory_for_other_visual_tas
     assert report["independent_review_verified"] is False
     with pytest.raises(VisualContractError):
         inspect_visual_direction(base(mode="PROMPT_ONLY"))
+
+def test_source_frame_plan_rejects_recreation_even_with_valid_reference():
+    bound = [{"source_ref": "source-video", "role": "literal source frame",
+              "allowed_influence": ["source pixels"], "source_sha256": "a"*64}]
+    plan = base(references=bound, frame_source_ref="source-video")
+    for operation in (None, "GENERATIVE_RECREATION", "CONTROLLED_IMAGE_EDIT"):
+        with pytest.raises(VisualContractError, match="deterministic frame operation"):
+            inspect_visual_direction({**plan, "proposed_operation": operation}, source_frame_only=True)
+    for operation in ("FRAME_EXTRACT_OR_CROP", "FRAME_COMPOSITE"):
+        report = inspect_visual_direction({**plan, "proposed_operation": operation}, source_frame_only=True)
+        assert report["source_frame_route_check"] == "DECLARED_ROUTE_COMPATIBLE"
+        assert report["actual_executor_verified"] is False
+        assert report["reference_fidelity_verified"] is False
+    with pytest.raises(VisualContractError, match="digest-bound"):
+        inspect_visual_direction({**plan, "frame_source_ref": "other", "proposed_operation": "FRAME_COMPOSITE"}, source_frame_only=True)
+    # An expressly authorized recreation remains legal; the check is scoped.
+    assert inspect_visual_direction({**plan, "proposed_operation": "GENERATIVE_RECREATION"})["source_frame_route_check"] == "NOT_REQUESTED"

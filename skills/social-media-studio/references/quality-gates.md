@@ -31,10 +31,14 @@
 - **Static images do not require camera motion, animation, a timeline, sound or video playback.** Add those only when the user requests a moving output.
 - Check the single intended scene, focal hierarchy, composition, subject readability, material/light, typography and mobile-size legibility where relevant.
 - Preserve reference roles: identify what may influence the result and what must not transfer.
-- Use canonical dimensions as explicit width × height plus orientation. Normalized ratios are always WIDTH:HEIGHT.
+- Use canonical dimensions as explicit width × height plus orientation. Normalized ratios are always WIDTH:HEIGHT. At direct-session delivery, measure the actual image bytes with an available decoder (no project required): a ratio-only request a:b passes iff width*b == height*a; an exact-size request requires both pixel dimensions to match. A near ratio is a mismatch, not a PASS. If the already composed candidate only misses geometry, compare an authorized deterministic minimal crop/reframe with regeneration; for a safe crop use reduced integer ratio a:b and k=min(floor(width/a), floor(height/b)), then inspect the proposed retained rectangle at k*a by k*b before exporting a separate candidate. Do not crop protected text/subjects, override exact-size requirements or silently change the framing of a preservation task. Re-decode the result, check exact geometry and retained content/pixels; otherwise reopen composition or return the mismatch. Correct geometry is NO_OP. This local technical check does not certify aesthetic or owner acceptance.
 - If the user explicitly supplies HEIGHT:WIDTH, reverse the axes when normalizing. For example, 4:3 HEIGHT:WIDTH becomes 3:4 WIDTH:HEIGHT and is portrait. If the axis order is genuinely ambiguous and changes the output, ask one concise clarification.
-- For a multi-aspect set, preserve the shared concept but design each aspect ratio independently. Do not merely crop one composition into every ratio unless explicitly requested.
+- For a multi-aspect set, preserve the shared concept but design each aspect ratio independently. When same-series continuity is required, compare the actual outputs against the bound baseline for protected style, identity, palette, typography and motifs as applicable; a correct ratio alone cannot pass. Use generation-governance for corrective routing. Do not merely crop one composition into every ratio unless explicitly requested.
 - Do not add collages, panels, UI, titles, slogans or extra images when prohibited or not requested.
+
+### Source-bound static visuals
+
+When the selected mode is an actual source frame, crop, deterministic composite or edit, bind source digest, exact frame/time, allowed spatial/pixel changes, exact text and required output geometry before selecting the executor. Distinguish ratio-only from exact pixel requirements. Generative recreation is not equivalent to a captured frame; do not substitute it when source fidelity is required. A legitimately authorized original illustration or expressive reinterpretation is a different mode. Read back the actual pixels against the source and planned operation; a legible title and correct ratio cannot compensate for broken lineage, missing required content or an exact-size mismatch.
 
 ## Motion, original video and animation only
 
@@ -53,6 +57,18 @@ Apply the following only when the deliverable actually contains motion:
 - Distinguish bitstream identity, PCM identity and perceptual similarity; never describe re-encoded audio as bit-identical.
 - Compare source and output, inspect the actual affected frames/audio, verify synchronization and report any unavoidable loss or truncation.
 - Do not upscale, crop, sharpen, denoise, recolor or alter unrelated material unless requested or explicitly approved.
+
+For selection, restoration or extension of audio rather than whole-stream preservation, use the exact applicable `audio-source-integrity` candidate reference. Map retained/excluded components and source/output time intervals; separate packet/sample identity, similarity, semantic inclusion/exclusion, source identity and continuity, synchronization and audible quality. Do not infer absence of excluded content from a low correlation or correct duration. Scope all evidence to tested intervals/channels, and report unverified semantic or perceptual obligations separately.
+
+### Authorized change localization and active-image geometry
+
+In a packaged video distinguish container dimensions, active content, embedded titles/captions, padding, overlay and temporal boundaries. Determine the intended retained rectangle from multiple relevant frames and source layout; crop detection is a diagnostic, not proof of the semantic active area. If the task is to retain the actual picture, do not substitute blur padding, stretching or a standard aspect ratio merely because it is common. Check source-to-output alignment, actual dimensions, protected content and audio/timing separately. A requested reframe to a different canvas is a valid counterexample.
+
+For a localized edit compare aligned before/after frames in the authorized region and protected complement, including representative pre-edit, in-edit and post-edit times. Mean absolute pixel difference or local correlation can help locate drift, but re-encoding, motion, timing, color conversion and small localized damage confound global scores. Inspect actual differences, do not use a fixed MAE threshold for quality or exact equality. For time trim use retained-range packet evidence when bitstream preservation is requested, not whole-file equality. Use existing `audio-source-integrity` and exact output conformance; no new production executor is implied.
+
+### Timed text
+
+For all-dialogue translation, subtitle replacement or bilingual layout, resolve `timed-text-integrity` by exact demand. Keep independent source coverage, translation/meaning, cue timing, spatial/text readability, rendered delivery and audio integrity as distinct obligations. Equal cue counts or matching sidecars cannot certify source completeness or actual synchronization.
 
 ## Quality scales and independent review
 
