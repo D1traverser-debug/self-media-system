@@ -20,7 +20,7 @@ def _text(value: Any, name: str) -> str:
         raise VisualContractError(f"{name} must be a nonempty string")
     return value.strip()
 
-def inspect_visual_direction(data: Mapping[str, Any]) -> dict[str, Any]:
+def inspect_visual_direction(data: Mapping[str, Any], *, source_frame_only: bool = False) -> dict[str, Any]:
     if not isinstance(data, Mapping) or data.get("schema_version") != "1.0":
         raise VisualContractError("visual direction requires schema_version 1.0")
     mode = data.get("mode")
@@ -66,6 +66,16 @@ def inspect_visual_direction(data: Mapping[str, Any]) -> dict[str, Any]:
                       "source_bytes_verified": False})
     if mode == "EDIT_EXISTING" and not references:
         raise VisualContractError("an existing-image edit needs the exact image reference and allowed influence")
+    # A source-frame requirement comes from the frozen owner/plan contract,
+    # independently of the proposed tool input. This checks a proposed route,
+    # not actual provider execution or pixel provenance.
+    operation = data.get("proposed_operation")
+    if source_frame_only:
+        if operation not in ("FRAME_EXTRACT_OR_CROP", "FRAME_COMPOSITE"):
+            raise VisualContractError("source-frame-only plan requires a deterministic frame operation; reopen the plan before generation")
+        source_ref = _text(data.get("frame_source_ref"), "frame_source_ref")
+        if not any(ref["source_ref"] == source_ref and ref["source_sha256"] for ref in bound):
+            raise VisualContractError("source-frame-only plan requires its exact digest-bound source reference")
     candidates = data.get("candidates", [])
     if not isinstance(candidates, list):
         raise VisualContractError("candidate IDs must be an array")
@@ -77,6 +87,10 @@ def inspect_visual_direction(data: Mapping[str, Any]) -> dict[str, Any]:
         "draft_prompt": prompt, "references": bound,
         "candidate_ids": list(candidates),
         "structural_status": "PASS",
+        "source_frame_route_check": "DECLARED_ROUTE_COMPATIBLE" if source_frame_only else "NOT_REQUESTED",
+        "checked_operation": operation if source_frame_only else None,
+        "checked_frame_source_ref": source_ref if source_frame_only else None,
+        "actual_executor_verified": False,
         "selected_task_graph": None, "generation_authorized": False,
         "generated_pixels_observed": False, "semantic_goal_verified": False,
         "composition_verified": False, "aesthetic_quality_verified": False,
