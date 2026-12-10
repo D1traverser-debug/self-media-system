@@ -44,7 +44,7 @@ A candidate must preserve:
 
 The project learning table is a candidate ledger. `record_learning` always creates `CANDIDATE`. It is not a global method registry and it does not grant execution authority.
 
-Direct-session work may not have a Studio project. For a material direct-session episode, use the owner's private Library experience casebook rather than creating a dummy project. This is an episodic source, not a second task ledger. Keep private owner preferences in a separate private profile; do not mix them into the public method catalog.
+Direct-session work may not have a Studio project. Materiality alone is not persistence authorization. Keep direct temporary episodes in current working memory; only an explicit owner archive instruction authorizes one unique current-session case, under the STUDIO_ENTRY archive contract. Do not auto-edit the casebook or any shared record. This is an episodic source, not a second task ledger. Keep private owner preferences in a separate private profile; do not mix them into the public method catalog.
 
 An explicit owner preference is authoritative within its scope and may be applied immediately. It is not an empirical method claim and does not need two replays. A method proposed from observed success/failure remains a candidate until the complete evidence ladder is satisfied. Never promote a one-off selection or a personal taste into a universal craft rule.
 
@@ -72,7 +72,7 @@ No single success, Boolean self-assertion, opaque URI, provider marketing claim 
 ## 5. Owner preference, episode and method are separate knowledge types
 
 - **Owner preference:** private, source-attributed, scoped, ranked and supersedable by current instruction. It guides choices but is not a claim that a method works universally.
-- **Episode:** private, date- and task-scoped record of actual goal, source, corrections, failed approach, selected outcome, root cause and unresolved proof. Direct sessions use the private Library casebook; durable projects may also retain project-local events and learning candidates.
+- **Episode:** private, date- and task-scoped record of actual goal, source, corrections, failed approach, selected outcome, root cause and unresolved proof. Only explicitly archived direct sessions create a unique private Session Case; durable projects may retain project-local events and learning candidates within their exact scope.
 - **Method:** reusable mechanism with explicit applicability, evidence, counterexamples, failure conditions, replay, rollback and lifecycle. It enters the shared catalog only through the full evidence gate.
 
 A direct owner correction is not the same thing as a method validation. A summary-level prior-chat retrieval is useful for preference/episode synthesis but cannot be misreported as exact transcript evidence or independent replay.
@@ -141,7 +141,7 @@ Use this contract on every substantive owner-facing task. It applies to direct c
 ### Before the first consequential decision
 
 1. Resolve the exact current owner demand and professional demand profile.
-2. Retrieve only the applicable canonical method sources, the private routing index, relevant owner preference atoms and relevant Session Case/project-card evidence. Use the archive-first gap map before reopening a previously inspected source.
+2. First bind the current conversation goal, deliverable and selected exact source identities per STUDIO_ENTRY. Retrieve only applicable generic methods and scoped stable preferences; the private routing index is a locator. A relevant authorized archived case may support a method choice, but never supply current task identity or state. Use the archive-first gap map only for explicit reconstruction of that exact archived task. Never retrieve an unrelated or unarchived temporary task as context.
 3. Distinguish source authority and evidence level: current owner instruction, original owner message, verified file/tool record, derived summary, candidate method or unavailable evidence.
 4. If a relevant source cannot be retrieved, mark the gap explicitly. Never imply that an uninspected archive or a summary-level source was read as an original.
 
@@ -176,7 +176,7 @@ Compare the planned action map with the actual artifact, operation and outcome. 
 - NOT_APPLICABLE: the trigger/scope did not apply.
 - OUTCOME_UNVERIFIED: execution occurred but no adequate independent outcome evidence exists.
 
-Capture preventable owner corrections and avoidable rework separately from legitimate owner scope changes. A successful artifact after repeated owner correction is not evidence that the learning loop worked.
+Capture preventable owner corrections and avoidable rework separately from legitimate owner scope changes in the current session. Persist only within separately authorized exact archive, durable project or scoped learning change; never auto-update shared records. A successful artifact after repeated owner correction is not evidence that the learning loop worked.
 
 ### Repair the layer that actually failed
 
