@@ -199,7 +199,31 @@
       "id": "long-form-editorial",
       "ref": "skills/social-media-studio/references/long-form-editorial.md",
       "status": "CANDIDATE_REQUIRES_REVALIDATION",
-      "scope": "Long-form articles, essays and X Articles. Reader contract, argument/story architecture, information progression and payoff. Does not impose finance-specific evidence rules or short-form/video stages."
+      "scope": "LF-CORE (legacy F12): the single core route for substantive long-form work across essays, X Articles, explainers, investigations, case studies, personal essays and tutorials. Owns reader value, research, claims/explanation, structure, drafting, editing, assurance and delivery. Dynamic dependencies; no fixed template or short-form/video stages."
+    },
+    {
+      "id": "long-form-craft-atlas",
+      "ref": "skills/social-media-studio/references/long-form-craft-atlas.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "LF-ATLAS: diagnostic map for genre, reader-state, narrative, explanation and cognitive-load choices. It does not own deep argument engineering or sentence/paragraph repair; those belong to LF-ARG and LF-MICRO. Candidate, not a universal template."
+    },
+    {
+      "id": "long-form-argument-engineering",
+      "ref": "skills/social-media-studio/references/long-form-argument-engineering.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "LF-ARG / A01: optional reasoning module for thesis-driven, interpretive, explanatory, causal, comparative, predictive, normative and prescriptive claims. Uses claim/grounds/warrant, argument graph, causal alternatives, counterarguments and qualifiers. Do not impose on neutral reference or procedural tutorials."
+    },
+    {
+      "id": "long-form-reader-validation",
+      "ref": "skills/social-media-studio/references/long-form-reader-validation.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "LF-READER / R01 (legacy F14): optional independent reader evaluation for comprehension, argument understanding, explanation transfer, task success, narrative coherence, reader value, trust and variant decisions. Separate comprehension, preference, factual assurance and distribution."
+    },
+    {
+      "id": "long-form-microcraft-playbook",
+      "ref": "skills/social-media-studio/references/long-form-microcraft-playbook.md",
+      "status": "CANDIDATE_REQUIRES_REVALIDATION",
+      "scope": "LF-MICRO / M01 (legacy F13): deep sentence, paragraph, transition, detail, metaphor, rhetoric, emotion, quotation, explanation and ending craft. Select when a material micro-level uncertainty is already known during planning/writing or a defect appears in the draft; not a fixed prose formula or AI-humanizer."
     },
     {
       "id": "platform-packaging",
