@@ -596,3 +596,35 @@ Before promotion:
 7. Keep rollback simple: remove the route or revert the candidate document without affecting the CAOS control plane or existing article artifacts.
 
 A CI pass verifies code and routing contracts, not literary quality. A retrospective case replay supports case learning, not causal proof of technique effectiveness. No metric, style detector, self-review or checklist can substitute for actual reader outcome evidence.
+
+## 17. Problem-indexed technique treasury (candidate cross-reference)
+
+This index preserves 98 discovery labels from a retrospective learning discussion. Labels are retrieval aliases, not 98 independent mechanisms or validated skills. The original article was not independently reopened during this integration; case attribution and effectiveness remain unverified. Existing sections and specialist references retain authority. No source wording, financial assumptions or author-specific structure is imported.
+
+| IDs | Family | Existing route | Retrieval aliases |
+|---|---|---|---|
+| T01–T08 | Expression / topic | LF-ATLAS / LF-CORE | T01 Need penetration; T02 concrete predicament; T03 defamiliarization; T04 operational measure; T05 scarce-resource lens; T06 ends/means separation; T07 lived cost; T08 problem reclassification |
+| T09–T15 | Entry package | LF-CORE / platform packaging | T09 Benefit title; T10 counterintuitive cover; T11 effort framing; T12 time-scale contrast; T13 complementary entry; T14 deliverable preview; T15 standalone distribution unit |
+| T16–T24 | Opening | LF-MICRO §2 | T16 Shared predicament; T17 visible decision calculation; T18 micro-conflict; T19 delayed interpretation; T20 author motivation; T21 alternative paths; T22 future scenario; T23 reader contract; T24 concept definition |
+| T25–T36 | Sentence / rhetoric | LF-MICRO §§3,8,9 | T25 Short judgment; T26 functional rhythm; T27 conceptual distinction; T28 reversal; T29 concretization; T30 parallel escalation; T31 person switching; T32 evolving motif; T33 isolated beat; T34 qualification; T35 juxtaposition; T36 compressed conclusion |
+| T37–T46 | Paragraph | LF-MICRO §§4–5 | T37 Claim/explanation; T38 fact/revised reading; T39 claim/example/return; T40 data/consequence; T41 experience/mechanism; T42 claim/boundary; T43 explanation/action; T44 question turnover; T45 pause; T46 forward reference |
+| T47–T58 | Argument | LF-ARG | T47 Counterintuitive evidence; T48 evidence scales; T49 mechanism; T50 shared evidence/different conditions; T51 counterexample; T52 audience segmentation; T53 history/prediction boundary; T54 assumptions; T55 reproducible calculation; T56 experience/advice boundary; T57 counterfactual; T58 evidence/action warrant |
+| T59–T68 | Teaching | LF-CORE practical long-form | T59 Continuing case; T60 cumulative case state; T61 isolated parameter example; T62 worked-to-blank example; T63 novice path; T64 advanced path; T65 time budget; T66 explicit output; T67 self-explanation; T68 error rehearsal |
+| T69–T78 | Behavior | LF-CORE practical long-form / LF-MICRO §9 | T69 Grounded empathy; T70 remove false prerequisite; T71 concrete risk; T72 future-self message; T73 cooling-off interval; T74 defaults; T75 exceptions; T76 autonomy; T77 failure rehearsal; T78 periodic revisit |
+| T79–T90 | Visual | visual-development / LF-CORE | T79 Central proposition; T80 proportion grid; T81 nonlinear magnitude; T82 divergent trajectories; T83 paired comparison; T84 timeline; T85 unit blocks; T86 usable form; T87 semantic color; T88 visual grammar; T89 hierarchy; T90 standalone visual |
+| T91–T98 | Ending | LF-MICRO §11 / LF-CORE | T91 Opening return; T92 value-level shift; T93 concrete future; T94 motivation return; T95 outcome confirmation; T96 uncertainty; T97 review loop; T98 final compression |
+
+### Selective application cards
+
+| Problem / trigger | Candidate operation | Acceptance / falsifier |
+|---|---|---|
+| Abstract stakes (T07, T40, T71) | Trace a supported mechanism to a concrete choice or observable cost; compare direct explanation | Reader can identify the connection; reject invented consequences or emotional exaggeration |
+| Scene feels preachy (T17–T19) | Compare direct thesis with a verified predicament followed by interpretation | Orientation remains clear; reject delayed meaning that creates confusion or invented interiority |
+| Concepts conflated (T27, T35, T50) | Name variables, hold common evidence fixed, identify the condition that changes the inference | A counterexample distinguishes the concepts; reject cosmetic antithesis |
+| Sections feel disconnected (T32, T44, T46) | Map recurring concept's changing meaning, answered question and actual downstream use | Each recurrence adds meaning; each forward reference resolves; remove decorative repetition |
+| Practical example resets (T59–T62) | Track inputs and intermediate outputs across steps; compare isolated examples | Recompute end to end; reject inconsistent state or unnecessary case complexity |
+| Reader cannot apply advice later (T72–T78) | Compare optional precommitment, exception, review and simpler instructions | Test changed facts and override; reject coercive defaults or unsupported behavioral claims |
+| Graphic duplicates prose (T79–T90) | Route by information task; compare no-image alternative, check encoding and labels | Specific incremental reader function; reject misleading scale or decorative text |
+| Ending merely repeats (T91–T98) | Compare direct answer with return to opening at changed meaning | Body earns final implication; reject forced circularity or new unsupported claims |
+
+For actual use: identify the observed defect, select the smallest useful mechanism, read its existing reference, compare an alternative or omission, apply to the actual draft, and record before/after, negative case, reader evidence and burden in the existing work packet. Do not require all aliases, invent a new controller or treat a combination as a recipe. Synthetic transfer example: a debugging guide can use a cumulative failing-test case; a short reflective essay may reject that same structure and use a changing motif. These are applicability probes, not real replays. Promotion remains governed by §16 and the existing self-learning protocol.
